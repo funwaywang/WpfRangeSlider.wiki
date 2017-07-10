@@ -1,6 +1,6 @@
 Welcome to the WpfRangeSlider wiki!
 
-A WPF Control, with to Thumb to adjust show range,
+A WPF Control, with two Thumb to adjust show range,
 there are 4 main dependency properties:
 
 * **MaximizeValue** - the max value can be
